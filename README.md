@@ -1,2 +1,11 @@
-# Project-BTL
-Hệ thống dùng để theo dõi và phân tích xu hướng công bố bài báo khoa học theo thời gian
+## Features
+- Publication management
+- Search & filter
+- Trend analysis
+- Dashboard visualization
+- Citation tracking
+
+## Technologies
+- Frontend: ReactJS
+- Backend: Spring Boot
+- Database: MySQL
